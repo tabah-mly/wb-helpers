@@ -1,0 +1,1 @@
+Get-PnpDevice -Class AudioEndPoint -Status OK | Select-Object FriendlyName, InstanceId
